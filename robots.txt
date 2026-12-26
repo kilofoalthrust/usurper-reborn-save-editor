@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kilofoalthrust.github.io/usurper-reborn-save-editor/sitemap.xml
